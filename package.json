@@ -1,0 +1,38 @@
+{
+  "name": "template-rabbit-mq-producer",
+  "version": "1.0.0",
+  "description": "Template for a RabbitMQ producer in based on TypeScript Fastify application with Dependency Injection",
+  "type": "module",
+  "main": "dist/main.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "prepare": "husky install",
+    "build": "tsc",
+    "dev": "tsx watch src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/amqplib": "^0.10.7",
+    "@types/node": "^25.6.0",
+    "husky": "^9.1.7",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.3"
+  },
+  "dependencies": {
+    "@fastify/swagger": "^9.7.0",
+    "@fastify/swagger-ui": "^6.0.0",
+    "amqplib": "^0.10.7",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.8.5",
+    "reflect-metadata": "^0.2.2",
+    "tsyringe": "^4.10.0"
+  }
+}
